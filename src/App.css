@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 64rem;
+  width: 100%;
+  background-color: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box {
+  background-color: #ffffff;
+  height: 52rem;
+  border-radius: 10px;
+  width: 24rem;
+  padding-top: 10px;
+}
+
+.box .heading {
+  color: #39834d;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.box p {
+  font-weight: 600;
+}
+
+.box .div {
+  margin-left: 12px;
+  margin-top: 8px;
+}
+
+.box .div input {
+  margin-top: 8px;
+  width: 94%;
+  border-radius: 5px;
+  font-weight: 600;
+  height: 1.50rem;
+  font-size: 10px;
+  outline: none;
+  border: 1px solid gray;
+  padding-left: 10px;
+}
+
+.box .div1 {
+  margin-left: 12px;
+  margin-top: 8px;
+}
+
+.box .div2 {
+  display: flex;
+  flex-direction: row;
+  gap: 10;
+  left: 40px;
+  width: 100%;
+  position: relative;
+}
+
+.box .div1 .male {
+  width: 20%;
+
+}
+
+.box .div1 .male input {
+  width: 20%;
+}
+
+.box .div1 .female {
+  width: 20%;
+}
+
+.box .div1 .female input {
+  width: 20%;
+}
+
+.box .div1 .other {
+  width: 20%;
+  margin-left: 26px;
+}
+
+.box .div1 .other input {
+  width: 20%;
+
+}
+#file {
+  padding-top: 2px;
+}
+.div select {
+  width: 94%;
+  margin-top: 10px;
+  height: 2rem;
+  padding-left: 10px;
+}
+.box .div #about {
+  font-size: 16px;
+}
+.box .div .div4 {
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+  gap: 20px;
+  margin-left: 30px;
+}
+.box .div4 .btn {
+background-color: #4caf50;
+color: white;
+outline: none;
+border: none;
+padding: 10px 50px;
+border-radius: 8px;
+
+}
